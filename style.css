@@ -1,0 +1,52 @@
+*{
+    padding:0;
+    margin:0;
+    text-decoration: none;
+    color:inherit;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: rgba(0,0,0,0.8);
+}
+body{
+    text-align: center;
+    background-color:whitesmoke;
+}
+h1{
+    margin: 1rem 0.5rem;
+}
+h3{
+    margin:1rem 0.5rem;
+}
+.game{
+    padding:1rem;
+    display:flex;
+    justify-content:center;
+}
+.btn{
+    width:150px;
+    height:150px;
+    border:6px solid black;
+    margin:1rem;
+    border-radius:0.75rem;
+}
+.green{
+    background-color:#2E9699;
+}
+.yellow{
+    background-color:#F7DC67;
+}
+.orange{
+    background-color: #F56C40;
+}
+.pink{
+    background-color: #A7236F;
+}
+.flash{
+    background-color: white;
+}
+
+.playerFlash{
+    background-color: palegreen;
+}
+.gameOver{
+    background-color: red;
+}
