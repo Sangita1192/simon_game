@@ -4,6 +4,7 @@ let gameState = false;
 let level = 0;
 let colors = ['green', 'yellow', 'pink', 'orange'];
 let score = 0;
+let highestScore =0;
 
 let gameText = document.querySelector('h2');
 let allBtns = document.querySelectorAll('.btn');
@@ -66,9 +67,10 @@ function checkBtn() {
         setTimeout(() => {
             body.classList.remove('gameOver')
         }, 250);
-        gameText.innerHTML = `GAME OVER! Your Score was ${score} </br> Press any key to restart`;
+        highScore();
+        gameText.innerHTML = `GAME OVER! Your Score was ${score}. </br> Highest Score is ${highestScore} </br> Press any key to restart`;
         resetGame();
-    }
+    } 
 }
 
 function resetGame() {
@@ -77,5 +79,11 @@ function resetGame() {
     gameState = false;
     level = 0;
     score = 0;
+}
 
+
+function highScore(){
+    if(score >= highestScore){
+        highestScore = score;
+    }
 }
